@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\hackathonveinovasyongrup20\hackathonveinovasyongrup20\Properties\PublishProfiles\ClickOnceProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="anasayfagörünüm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ayarlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="banner2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ekipDuzenle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ekipler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="hackathonlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="hakkimizda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="juriler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="jurimentorekleme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="karsilama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="mentor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="müsteriekleme.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="navbar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="raporlama.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="skorboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="takvimcs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="yardim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="üst.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="üyekabul.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="üyeyönetim.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
